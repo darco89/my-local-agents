@@ -38,7 +38,7 @@ Connect your local **model** and create an **agent** with llama-vscode, via `Ctr
  - its "**init-command.md**" file content:  
   Paste the content into a new llama-vscode command (`Ctrl+Shift+M` -> `Commands..`).
 
-**2.** With *llama-vscode Agent Pane*, set your Environment (or `Ctrl+Shift+M` + `Environments..`)to use your local model and agent.
+**2.** With *llama-vscode Agent Pane*, set your Environment (or `Ctrl+Shift+M` + `Environments..`) to use your *local* model and agent.
 
 **3.** Create a **new conversation** window and type `/init-command`:
   - Your local agent should use llama-vscode tooling to bring the remaining context-files to your workspace, as well as the shared folders you would like.
