@@ -1,0 +1,10 @@
+/desktop.ini
+*.lnk
+*.zip
+*.log
+*.code-workspace
+.vscode/
+.dump/
+/SOUL.md
+/AGENTS.md
+/USER.md
