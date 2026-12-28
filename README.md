@@ -1,4 +1,4 @@
-# **ai-local-agents** - custom agents with *llama-vscode*
+# **my-local-agents** - custom agents with *llama-vscode*
 
 
 > **About:**
@@ -7,13 +7,13 @@ This is the first project I created to learn about agentic programming.
 
 This is a **custom agents repository**, to keep the files used to configure local agents to my liking. Not necessarily the best configurations, but they have small models in mind.
 
-> **llama-vscode** allows you to customize agents on top of a *raw-ish* harnass.
+> **llama-vscode** allows you to customize agents on top of a *raw-ish* harness.
 
-- This project explores customized sets of agents' instructions to work with local models, on a harnass that doesn't inject much context by itself (llama-vscode).
+- This project explores customized sets of agents' instructions to work with local models, on a harness that doesn't inject much context by itself (llama-vscode).
 
 > **Environment Stack:** 
-- Local Model with inferece by `llama.cpp` (*localhost:8080*)
-- Local Custom Agent on a `llama-vscode` harnass (in ***VS Code***).
+- Local Model with inference by `llama.cpp` (*localhost:8080*)
+- Local Custom Agent on a `llama-vscode` harness (in ***VS Code***).
 
 > **Agents here**:  
 - **Codector_v1** is my first final result of this playground - a VS Code Assistant, available here as an example. Use it as your own assistant, or build one yourself based on its files.
@@ -43,7 +43,7 @@ Connect your local **model** and create an **agent** with llama-vscode, via `Ctr
 **3.** Create a **new conversation** window and type `/init-command`:
   - Your local agent should use llama-vscode tooling to bring the remaining context-files to your workspace, as well as the shared folders you would like.
 
-### Voilá! Enjoy the agent!
+### Voilà! Enjoy the agent!
 
 > Need a bit more details? keep reading.
 
@@ -64,7 +64,7 @@ With *llama-vscode Main Menu*, create a **Tools Model** (`Ctrl+Shift+M` -> **Mod
 
 # Using this repository
 
-> Add a folder under **playground** directory, for your new new agent. 
+> Add a folder under **playground** directory, for your new agent. 
 
 ### Use this folder while optimizing your agent:
 - save .md files (context files) that yielded good results here, as baselines' backups.
@@ -77,7 +77,7 @@ With *llama-vscode Main Menu*, create a **Tools Model** (`Ctrl+Shift+M` -> **Mod
 - Separate good files from the playground dump:  
 Create a new agent sub-folder in this repository with the good ones. 
 
-- I suggest an `init-agent-command.md` to be included, to load the full agent context into any workspace effortlessly, along with useful directories that he can (collaboratively) work on, outside of projects' root. E.g., create an `init-command.md` that achieves:
+- I suggest an `init-command.md` to be included, to load the full agent context into any workspace effortlessly, along with useful directories that he can (collaboratively) work on, outside of projects' root. E.g., create an `init-command.md` that achieves:
   1. Load the agent-context files to the root of the directory.
   2. Create a VS Code workspace file (`.code-workspace`) that also loads a folder where you share Agents data (inputs, outputs, reports, etc)
     This is useful so your agents have access to folders outside the main project directory (since they are limited to workspace's scope).
