@@ -3,31 +3,32 @@
 ## **Goals:** 
 > Provide the agent with initial context files.
 
-> Create a workspace that is prepared to work with local AI agents
+> Prepare the users' workspace to include the AI-Hub directory structure.
 
 > Launch this new workspace in a new VS Code Instance.
 
 ## Rationale
-This command should be executed without interruptions. 
+- Ignore your normal workflow while executing this command.
+- This command should be executed without interruptions. 
+- Execute the full workflow silently and report without asking for confirmation at each step.
 
-This is an initialization/setup command.
+**VS Code workspace**  
+This command prepares the current users' project workspace to work with a custom local AI agent:
+- It creates a `.code-workspace` file at the root of current workspace.
+- Recognize and refer to the root of this VS Code workspace path as `{{ProjectRoot}}`.
 
-Execute the full workflow silently and report without asking for confirmation at each step.
+**AI-Directory**  
+This command includes the following folder in the users' current workspace.  
+**path:** `K:\Arco\Dev\AI-HUB\AI-bin`  
+- Recognize and refer to the **AI-Directory** path as `{{SharedDirectory}}`.
 
-**Templates Folder**: `K:\Arco\Dev\AI-HUB\ai-local-agents\agents\codector_v1\context`
-
-**AI-Directory**: `K:\Arco\Dev\AI-HUB\AI-bin`
-
-Recognize and refer to the root of this VS Code workspace as `{{ProjectRoot}}`.
-
-Recognize and refer to the user's **AI-Directory** as `{{UserDirectory}}`.
-
-> Ignore your normal workflow while executing this command.
+**Templates Folder**  
+**path:** `K:\Arco\Dev\Projects\ai-local-agents\agents\codector_v1\context`
 
 ## Command execution
 - Follow `# 2. Initialization Command Workflow`, until you finish all its steps.
 - You may perform all actions necessary to achieve the command workflow without asking for more permissions.
-- Use the most direct tools for the goal (e.g., don't read files if you just need to copy them).
+- Don't read the files that you just need to copy.
 
 ## Boundaries
 - Do not overwrite existing files.
@@ -36,7 +37,6 @@ Recognize and refer to the user's **AI-Directory** as `{{UserDirectory}}`.
 ---
 
 # 2. Initialization Command Workflow
-
 
 ## 2.1. Copy Agent Context Files
 - Copy the following files to the root of the current VS Code workspace, from the pre-configured `Templates Folder`:
@@ -49,12 +49,12 @@ Recognize and refer to the user's **AI-Directory** as `{{UserDirectory}}`.
 ### 2.2.1. New Workspace file
 
 - Create a file called `codector-project.code-workspace`, at the root of this VS Code workspace:
-  - Make sure this file includes both: the `{{ProjectRoot}}` and the `{{UserDirectory}}`, as in this *json*:
+  - Make sure this file includes both: the `{{ProjectRoot}}` and the `{{SharedDirectory}}`, as in this *json*:
 
           {
             "folders": [
               { "path": "{{ProjectRoot}}"},
-              { "path": "{{UserDirectory}}" }
+              { "path": "{{SharedDirectory}}" }
             ],
             "settings": {}
           }
