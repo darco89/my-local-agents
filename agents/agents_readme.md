@@ -6,9 +6,6 @@ This directory contains **a sub-folder per agent**, that includes all files rela
 
 Each *Agent's Sub-folder* should also contain a readme.md file to describe respective agent usage.
 
-
-As I finish configuring and improving my agents, I will "publish" their relevant components, under `/agents`.
-
 ## *Agents' sub-folder*
 
 > ### `instructions` directory
@@ -33,12 +30,15 @@ Store the files AGENTS.md, USER.md, SOUL.md here.
 
 - Contains the **llama-vscode-rules.md** with the ones that the agent expects to exist.
 
-  Your setting "llama-vscode.agent_rules" should point this file path. 
-  Or just leave this file in the root of your VS Code workspace.
-
+  Your setting "`llama-vscode.agent_rules`" should reference this file path. 
+  Or just leave `llama-vscode-rules.md` file in the root of your VS Code workspace.
 
   > Note:
 
   These rules are not part of the agent itself, but the agent was created having them in mind.
 
   Include these rules in your shared rules file, or in another one of the context files.
+
+> ### `vscode` directory
+
+In the VS Code Agent Pane, we may use our local agent too, but it will be bloated with pre-injected context from Copilot's harness. Still, we can add our own set of instructions, with a `name.agent.md` file.

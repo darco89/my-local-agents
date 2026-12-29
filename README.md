@@ -17,6 +17,7 @@ This is a **custom agents repository**, to keep the files used to configure loca
 
 > **Agents here**:  
 - **Codector_v1** is my first final result of this playground - a VS Code Assistant, available here as an example. Use it as your own assistant, or build one yourself based on its files.
+- More about my llama-vscode agents can be found in `agents\agents_readme.md`.
 
 > **Hints:** 
 
