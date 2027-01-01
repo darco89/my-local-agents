@@ -6,17 +6,17 @@ Read this file to completely understand it before executing its workflow.
 
 > Obtain initial context files for usage with llama-vscode.
 
-> Prepare the users' workspace to include the AI-Hub directory structure.
+> Prepare the users' workspace to include the Shared Directories.
 
 > Launch the newly prepared workspace in a new VS Code Instance.
 
 ## **Rationale**
 - Ignore your normal workflow while executing this command.
 - This command should be executed without interruptions. 
-- Execute the command's workflow silently and perform without asking for confirmation at each step.
+- Execute the command's workflow and perform without asking for confirmation at each step.
 
 **AI-Directory**  
-This command will include the following directory in the users' current workspace.  
+This command will include the following directory in the users' current workspace: 
 **path**: `K:\Arco\Dev\AI-HUB\AI-bin`  
 - Recognize and refer to this path as `{{SHARED_DIRECTORY}}`.
 
@@ -25,7 +25,7 @@ This command will include the following directory in the users' current workspac
 - Recognize and refer to this path as `{{TEMPLATES_DIR}}`.
 
 **Llama Rules Folder**  
-**path**: `K:\Arco\Dev\AI-HUB\my-local-agents\agents\codector_v1\llama-vscode\shared-rules`
+**path**: `K:\Arco\Dev\AI-HU\my-local-agents\agents\codector_v1\llama-vscode\shared-rules`
 - Recognize and refer to this path as `{{LLAMA_RULES_DIR}}`.
 
 ## Command execution  
@@ -51,10 +51,7 @@ This command will include the following directory in the users' current workspac
 ### 2.2.1. New Workspace file  
 
 - Create a file called `codector-project.code-workspace`, at the root of this workspace:
-  - This file is used under a Windows File-System! 
-  - You must use Windows-styled absolute paths in this file!
-  - Use JSON-escaped paths!
-  - Make sure this file includes both: this project and the `{{SHARED_DIRECTORY}}`, as in the following *json*.
+  - Make sure this file includes both: this project and the `{{SHARED_DIRECTORY}}`, as in the following *json*, while using Windows-styled absolute paths and also preventing *json escaped characters*:
 
           {
             "folders": [
@@ -63,10 +60,13 @@ This command will include the following directory in the users' current workspac
             ],
             "settings": {}
           }
+  - The final *json* must be readable by VS Code on Windows, with proper UTF-8 encoding and CRLF line endings.
 
 ### 2.2.2. VS Code Instance for new Workspace:
 
-- Open a new VS Code instance from the workspace file you created in prior steps.
+When you finish building the .json file with final values:
+- Open a new VS Code instance from the file using `code`. 
+- Do NOT consider this command successfully executed  unless you properly launch VS Code from the new file (with desired directories).
 
 ## 2.3. Report
 
