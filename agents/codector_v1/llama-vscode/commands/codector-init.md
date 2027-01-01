@@ -25,7 +25,7 @@ This command will include the following directory in the users' current workspac
 - Recognize and refer to this path as `{{TEMPLATES_DIR}}`.
 
 **Llama Rules Folder**  
-**path**: `K:\Arco\Dev\AI-HU\my-local-agents\agents\codector_v1\llama-vscode\shared-rules`
+**path**: `K:\Arco\Dev\AI-HUB\my-local-agents\agents\codector_v1\llama-vscode\shared-rules`
 - Recognize and refer to this path as `{{LLAMA_RULES_DIR}}`.
 
 ## Command execution  
@@ -34,7 +34,8 @@ This command will include the following directory in the users' current workspac
 - Perform according to the following workflow without asking for more permissions.
 
 ## Boundaries  
-- Do not overwrite or modify any existing files.
+- Do not overwrite, modify delete or purge any existing files. 
+- Existing project files must remain intact and untouched.
 
 # 2. Initialization Command Workflow  
 
