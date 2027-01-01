@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "/mnt/k/Arco/Dev/AI-HUB/my-local-agents/agents/codector_v1/llama-vscode/context/SOUL.md",
+    "/mnt/k/Arco/Dev/AI-HUB/my-local-agents/agents/codector_v1/llama-vscode/context/USER.md",
+    "/mnt/k/Arco/Dev/AI-HUB/my-local-agents/agents/codector_v1/llama-vscode/context/llama-vscode-rules.md"
+  ],
+  "agents": {
+    "Codector": {
+      "description": "Codector is a coding agent using custom system prompt + shared rules",
+      "system": "{file:/mnt/k/Arco/Dev/AI-HUB/my-local-agents/agents/codector_v1/llama-vscode/instructions/codector-instructions.md}"
+    }
+  },
+  "providers": {
+    "local-llama": {
+      "name": "Local llama.cpp",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8080/v1"
+      },
+      "models": {
+        "local-model": {
+          "name": "CodectorModel"
+        }
+      }
+    }
+  }
+}

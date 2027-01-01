@@ -1,30 +1,78 @@
-# Codector-v1
-Codector is an AI Tools Model Agent based on Qwen3.5-4B (Q4).
+# Codector
+Codector is an AI Agent that I use for coding assistance, based on small local AI Models.
 
-It is designed to be used in VS Code via llama-vscode extension.
+***
 
-# USER MANUAL
+# `copilot-github` directory
+> WIP!  
 
-## Launch Qwen3.5 in llama.cpp:
-- **Server** (`...\model-launchers\qwen3.5-4B-twoodys-server.sh`)
+**For global configuration**  
+This file should match the path `%USERPROFILE%\.copilot\agents\name.agent.md` - you might have to create the folder "agents", as it doesn't exist by default.
 
-## Create and Initialize Codector
-`Ctrl+Shift+A` opens llama-vscode panel.
+**Per-project (workspace)**:  
+Use `.github/agents/name.agent.md` in your project root
 
-Start chatting and working with Codector in VS Code, via llama-vscode Extension.
+> The copilot-github profile was not really prepared or tested, but worked as POC.
 
-run `init-codector` in order to load specific agent context and prepare vscode workspace to work with it.
+***
+
+# `copilot-vscode` directory
+
+> WIP!  
+
+This file should be pasted in: <?>
+
+In the VS Code Agent Pane `(Ctrl+Shift+A)`, it will be bloated with pre-injected context from Copilot's harness. 
+Still, we can add our own set of instructions, with a `name.agent.md` file.
+
+> The copilot-vscode profile was not really prepared or tested, but worked as POC.
+
+***
+
+# `llama-vscode` directory
+
+Create and Initialize Codector in *llama-vscode*:
+- Press `Ctrl+Shift+A` to open *llama-vscode Agent Pane*.
+- Create a new agent for Codector and set its *System Instructions*.
+- Select or create an environment with *Codector* chosen as your agent.
+- Start a new conversation:
+  Type `/init-codector` in order to load *Codector* and prepare VS Code workspace to work with it.
+
+
+## **commands**
+
+Contains the `codector-init-command.md` to initialize Codector:
+- This should be added to *llama-vscode commands* using the extension's Main Menu.
+- When executed, brings necessary context files and "eventual shared folders" to current workspace.
+
+## **instructions**
+
+Paste `codector-instructions.md` content in *llama-vscode* Agent's System Instructions. It contains the *llama-vs-code* ***System Instructions*** for Agent:
+ - Identifies Codector
+ - Defines agent behavior and workflow for the project.  
+ 
+## **shared-rules**
+
+Contains the **`llama-vscode-rules.md`** with the ones that Codector expects to exist.
+
+This file path should be referenced in the VS Code setting "`llama-vscode.agent_rules`". Or just leave `llama-vscode-rules.md` file in the root of your VS Code workspace and it will ignore the settings' path.
+  
+> **Note**  
+These rules are shared among agents used by llama-vscode (only this extension's).
+
+***
+
+# `opencode` directory
+
+> WIP!  
+
+Providing one simple and another more complex examples to configure Codector in Opencode. These are "global settings" config examples.
+
+***
+
+# `t3code` directory
+> WIP! 
+
+In our setup, T3 code uses our Ubuntu's OpenCode agents, therefore we use Opencode's context files, commands, etc.
 
 ### Enjoy codector!
-
-> Need more details? Keep reading
-
-## Configure AI Models with llama-vscode
-- llama-vscode Menu: `Ctrl+Shift+M` 
-- llama-vscode Panel: `Ctrl+Shift+A`
-- in llama-vscode Menu: add `External Tools Model`
-  - Name it and set a description.
-  - Target llama.cpp endpoint (http://127.0.0.1:8080).
-  - Make sure to select it, see llama-vscode Panel current environment.
-  - Make sure to create a new agent 
-  - Start a new chat to make sure codector replies.

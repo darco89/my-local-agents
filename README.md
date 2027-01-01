@@ -1,67 +1,21 @@
-# **my-local-agents** - custom agents with *llama-vscode*
+# **my-local-agents** 
 
 
 > **About:**
 
-This is the first project I created to learn about agentic programming.
+Custom agents configuration and initialization files repository.  
+Keeps the files used to configure local agents to my liking, or yours - if you are willing to contribute.  
+Not necessarily the best configurations, but the ones I have been using and work for me.
 
-This is a **custom agents repository**, to keep the files used to configure local agents to my liking. Not necessarily the best configurations, but they have small models in mind.
-
-> **llama-vscode** allows you to customize agents on top of a *raw-ish* harness.
-
-- This project explores customized sets of agents' instructions to work with local models, on a harness that doesn't inject much context by itself (llama-vscode).
-
-> **Environment Stack:** 
-- Local Model with inference by `llama.cpp` (*localhost:8080*)
-- Local Custom Agent on a `llama-vscode` harness (in ***VS Code***).
+- This project explores customized sets of agents' instructions and context, to work with small local models, on different harnesses.
 
 > **Agents here**:  
-- **Codector_v1** is my first final result of this playground - a VS Code Assistant, available here as an example. Use it as your own assistant, or build one yourself based on its files.
-- More about my llama-vscode agents can be found in `agents\agents_readme.md`.
+- **Codector** is my first custom agent - designed to be a VS Code Assistant. Available here as an example to follow.  
+Use it as your own assistant, or build one yourself based on its files.
 
-> **Hints:** 
-
-- `Ctrl+Shift+A` -> open *llama-vscode Pane*
-
-- `Ctrl+Shift+M` -> open *llama-vscode Menu*
-
-# How to use agents from this project
-
-> **Checklist**  
-Make sure you have your **model** already **running** with `llama.cpp`.  
-Make sure you have `llama-vscode` extension installed in your **VS Code**.  
-Connect your local **model** and create an **agent** with llama-vscode, via `Ctrl+Shift+M`
-
-**1.** Choose an **agent** from this repository and get:
- - its "**instructions.md**" file content:  
-   Paste the content into the System Instructions of a new llama-vscode Agent 
-   (`Ctrl+Shift+M` -> `Agents..`).
- - its "**init-command.md**" file content:  
-  Paste the content into a new llama-vscode command (`Ctrl+Shift+M` -> `Commands..`).
-
-**2.** With *llama-vscode Agent Pane*, set your Environment (or `Ctrl+Shift+M` + `Environments..`) to use your *local* model and agent.
-
-**3.** Create a **new conversation** window and type `/init-command`:
-  - Your local agent should use llama-vscode tooling to bring the remaining context-files to your workspace, as well as the shared folders you would like.
-
-### Voilà! Enjoy the agent!
-
-> Need a bit more details? keep reading.
-
-## Creating a model with *llama-vscode*
-With *llama-vscode Main Menu*, create a **Tools Model** (`Ctrl+Shift+M` -> **Models...**) - Create external model, pointing to your own model's *port* running on `llama.cpp` (e.g. http://127.0.0.1:8080). 
-> This will allow you to work with your local model, as a Tools Model. Add a "Completion Model" if you would like one with autocomplete.
-
-## Creating Agents with *llama-vscode*
-- With *llama-vscode Main Menu*, create an **Agent** (`Ctrl+Shift+M` -> **Add Agent**):
-  - Give it simple **System Instructions** (via *llama-vscode* pane)
-  - Assign some **Tools** for the agent to use (click the tools gizmo)
-  - Start by a new conversation and test *llama-vscode tools calling* compatibility.
-- Create/update the agent-context files **in the root of this project:** `AGENTS.md`, `USER.md` and `SOUL.md` (that will be the starting context of your agents sessions).
-- Make sure `llama-vscode shared rules` fit to the agent role, or change accordingly. These shared rules are in a file that must be called `llama-vscode-rules.md`
-
-
-> Ready to start testing your custom agent!
+> **Environment Stack:** 
+- Local Model with inference by `llama.cpp` - in my case: running on local WSL2's virtual Ubuntu.
+- Local Custom Agent on the harness of your choice - in my case: running on Windows host.
 
 # Using this repository
 

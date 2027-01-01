@@ -1,0 +1,16 @@
+ {
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "local-llama": {
+      "name": "Local llama.cpp",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8080/v1"
+      },
+      "models": {
+        "local-model": {
+          "name": "Codector"
+        }
+      }
+    }
+  }
+}
